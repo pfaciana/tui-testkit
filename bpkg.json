@@ -1,0 +1,17 @@
+{
+	"name": "tui-testkit",
+	"version": "0.1.0",
+	"description": "A snapshot testing framework for TUI (Terminal User Interface) BASH scripts applications with full ANSI color support",
+	"global": false,
+	"scripts": [
+		"src/bashunit-compatible.sh",
+		"src/snapshot-testing.sh"
+	],
+	"files": [
+		"README.md"
+	],
+	"dependencies": {
+		"tui-toolkit": "0.1.0"
+	}
+}
+
