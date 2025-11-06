@@ -1,6 +1,6 @@
 {
 	"name": "tui-testkit",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "A snapshot testing framework for TUI (Terminal User Interface) BASH scripts applications with full ANSI color support",
 	"global": false,
 	"scripts": [
@@ -11,7 +11,7 @@
 		"README.md"
 	],
 	"dependencies": {
-		"tui-toolkit": "0.1.0"
+		"pfaciana/tui-toolkit": "0.2.0"
 	}
 }
 
